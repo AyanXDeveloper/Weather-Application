@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="shortcut icon" href="./images/237-2372176_weather-app-weather-app-logo-modified.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-card">
+        <div>
+            <div class="input-box">
+                <input type="text" placeholder="Search City" id="search-input">
+                <button class="search-btn" onclick="getWeather()"><i class="fa-solid fa-magnifying-glass fa-lg"
+                        style="color: #ffffff;"></i></button>
+            </div>
+            <div id="info-card" style="display: none;">
+                <div class="weather">
+                    <img id="weather-icon" class="fade-in-down" width="200px" height="200px" src="./images/weather/clouds.svg" alt="">
+                    <p id="temperature" class="temperature fade-in-element2"></p>
+                    <p id="area" class="area fade-in-element3"></p>
+                </div>
+                <div class="weather-report">
+                    <div class="humidity-div">
+                        <img width="35px" height="35px" src="./images/humidity (2).png" alt="">
+                        <div>
+                            <p id="humidity-value" class="humidity-value fade-in-element3"></p>
+                            <p class="humidity-title">Humidity</p>
+                        </div>
+                    </div>
+                    <div class="wind-div">
+                        <img width="45px" height="45px" src="./images/wind.png" alt="">
+                        <div>
+                            <p id="wind-value" class="wind-value fade-in-element3"></p>
+                            <p class="wind-title">Wind Speed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="search-city" class="search-city">
+                <img id="searchImg" class="fade-in-element" src="./images/message/search-city.png" alt="">
+                <div class="search-content-div">
+                    <h4 id="searchTitle" class="search-title fade-in-element2">Search City</h4>
+                    <p id="searchPara" class="search-para fade-in-element3">Search for a city to get weather information</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+
+</html>
